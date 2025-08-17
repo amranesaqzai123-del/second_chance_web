@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+
+# Logs
+*.log
+
+# VSCode settings
+.vscode/node_modules/
+node_modules/
