@@ -1,5 +1,12 @@
+# Node / Next.js
 node_modules/
-node_modules/
+.next/
+out/
+*.log
+
+# OS cruft
 .DS_Store
-.DS_Store
-node_modules
+
+# Env
+.env
+.env.*
