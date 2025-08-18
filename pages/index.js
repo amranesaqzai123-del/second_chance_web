@@ -1,63 +1,52 @@
-import Link from "next/link";
-
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white text-gray-800">
-      <header className="p-6 flex justify-between items-center bg-teal-600 text-white">
-        <h1 className="text-2xl font-bold">Second Chance</h1>
-        <nav>
-          <Link href="/privacy-policy" className="mr-4">Privacy</Link>
-          <Link href="/terms" className="mr-4">Terms</Link>
-          <Link href="/community-guidelines">Guidelines</Link>
-        </nav>
-      </header>
-
-      <section className="text-center py-20 bg-teal-100">
-        <h2 className="text-4xl font-bold text-teal-700">Find Your Second Chance 💕</h2>
-        <p className="mt-4 text-lg text-gray-700">
-          A modern dating app with verified profiles, swiping, and video calls.
+    <main>
+      {/* Hero Section (teal) */}
+      <section className="bg-teal-600 text-white min-h-[70vh] flex flex-col items-center justify-center text-center px-6">
+        <h1 className="text-5xl font-extrabold mb-4">
+          Welcome to <span className="text-yellow-300">Second Chance</span>
+        </h1>
+        <p className="text-lg mb-6 max-w-2xl">
+          Real connections, real second chances. Meet people ready to build something honest and lasting.
         </p>
-        <button className="mt-6 px-6 py-3 bg-teal-600 text-white rounded-lg shadow hover:bg-teal-700">
-          Get Early Access
-        </button>
-      </section>
-
-      <section className="py-16 px-6 grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-        <div>
-          <h3 className="font-bold text-xl text-teal-600">✔ Verified Profiles</h3>
-          <p className="mt-2">Every user goes through in-app photo/video verification.</p>
-        </div>
-        <div>
-          <h3 className="font-bold text-xl text-teal-600">💬 Smart Messaging</h3>
-          <p className="mt-2">Pay-per-message or unlock with premium membership.</p>
-        </div>
-        <div>
-          <h3 className="font-bold text-xl text-teal-600">📹 Video Calls</h3>
-          <p className="mt-2">Connect instantly with built-in secure video chat.</p>
+        <div className="flex space-x-4">
+          <a
+            href="#about"
+            className="bg-white text-teal-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-100 transition"
+          >
+            How It Works
+          </a>
+          <a
+            href="#contact"
+            className="bg-yellow-400 text-gray-900 font-semibold px-6 py-3 rounded-lg shadow hover:bg-yellow-300 transition"
+          >
+            Join Us
+          </a>
         </div>
       </section>
 
-      <section className="bg-teal-50 py-16 text-center">
-        <h3 className="text-2xl font-bold">Membership Plans</h3>
-        <div className="mt-8 grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-          <div className="border p-6 rounded-lg shadow">
-            <h4 className="text-xl font-bold text-teal-700">$10/month</h4>
-            <p>Basic features + location filter</p>
-          </div>
-          <div className="border p-6 rounded-lg shadow bg-teal-100">
-            <h4 className="text-xl font-bold text-teal-700">$20/month</h4>
-            <p>Unlimited likes + verified badge</p>
-          </div>
-          <div className="border p-6 rounded-lg shadow">
-            <h4 className="text-xl font-bold text-teal-700">$30/month</h4>
-            <p>All features + video calls + post sharing</p>
-          </div>
-        </div>
+      {/* About Section */}
+      <section id="about" className="py-20 bg-white text-center px-6">
+        <h2 className="text-4xl font-bold text-gray-800 mb-6">About Second Chance</h2>
+        <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          Second Chance is a dating platform focused on creating relationships—not just matches.
+          We help you connect with people who value growth, kindness, and commitment.
+        </p>
       </section>
 
-      <footer className="p-6 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Second Chance. All rights reserved.
-      </footer>
-    </div>
+      {/* Contact Section */}
+      <section id="contact" className="py-20 bg-gray-100 text-center px-6">
+        <h2 className="text-4xl font-bold text-gray-800 mb-6">Get in Touch</h2>
+        <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-6">
+          Have questions or want early access? We’d love to hear from you.
+        </p>
+        <a
+          href="mailto:info@secondchance.org"
+          className="bg-teal-600 text-white font-semibold px-6 py-3 rounded-lg shadow hover:bg-teal-700 transition"
+        >
+          Email Us
+        </a>
+      </section>
+    </main>
   );
 }
